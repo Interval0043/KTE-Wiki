@@ -76,7 +76,7 @@ Welfare Department employees wear many different color schemes of armbands depen
 
 ### Roster
 
-- [[Akira Schultz]] (LON's Chef)
+- N/A
 
 ## Power Department
 
@@ -89,7 +89,6 @@ Power Department employees wear armbands that are pitch black in color, with vib
 ### Roster
 
 - [[Sarah Astral]]
-- [[Leczia Schultz]]
 
 ## Ruling Department
 
@@ -102,4 +101,3 @@ Employees of the Ruling Department wear a gray armband with dark yellow hems, ha
 ### Roster
 
 - [[Theia Astral]]
-- [[Solus Lancer]]
